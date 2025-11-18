@@ -325,7 +325,7 @@
             Controls.Add(button2);
             Controls.Add(button1);
             Name = "Form1";
-            Text = "TheCalculator";
+            Text = "SharpCalculator";
             Load += Form1_Load;
             ResumeLayout(false);
             PerformLayout();
